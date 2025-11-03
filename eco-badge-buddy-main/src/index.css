@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 120 20% 97%;
+    --foreground: 150 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 15%;
+
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 120 40% 95%;
+    --secondary-foreground: 150 30% 15%;
+
+    --muted: 120 30% 92%;
+    --muted-foreground: 150 20% 45%;
+
+    --accent: 142 70% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 20% 88%;
+    --input: 120 20% 88%;
+    --ring: 142 76% 36%;
+
+    --radius: 0.75rem;
+
+    /* Eco-specific tokens */
+    --eco-green: 142 76% 36%;
+    --eco-light: 120 60% 90%;
+    --eco-badge: 142 70% 45%;
+    --eco-glow: 142 76% 36%;
+    
+    /* Gradients */
+    --gradient-eco: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(158 64% 52%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(120 40% 98%) 100%);
+    
+    /* Shadows */
+    --shadow-eco: 0 4px 20px hsl(142 76% 36% / 0.15);
+    --shadow-card: 0 2px 12px hsl(142 50% 50% / 0.08);
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 0 0% 98%;
+
+    --card: 217 33% 17%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 217 33% 17%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 158 64% 52%;
+    --primary-foreground: 222 47% 11%;
+
+    --secondary: 215 28% 17%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 215 28% 17%;
+    --muted-foreground: 217 10% 65%;
+
+    --accent: 158 64% 52%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 215 28% 25%;
+    --input: 215 28% 25%;
+    --ring: 158 64% 52%;
+
+    /* Eco-specific tokens */
+    --eco-green: 158 64% 52%;
+    --eco-light: 158 40% 25%;
+    --eco-badge: 158 64% 52%;
+    --eco-glow: 158 64% 52%;
+    
+    /* Gradients */
+    --gradient-eco: linear-gradient(135deg, hsl(158 64% 52%) 0%, hsl(142 76% 36%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(217 33% 17%) 0%, hsl(217 33% 20%) 100%);
+    
+    /* Shadows */
+    --shadow-eco: 0 4px 20px hsl(158 64% 52% / 0.25);
+    --shadow-card: 0 2px 12px hsl(158 64% 52% / 0.1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
